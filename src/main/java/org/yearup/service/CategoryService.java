@@ -15,17 +15,15 @@ public class CategoryService
     {
         this.categoryRepository = categoryRepository;
     }
-
+    // get all categories
     public List<Category> getAllCategories()
     {
-        // get all categories
-        return null;
+        return categoryRepository.findAll();
     }
-
+    // get category by id
     public Category getById(int categoryId)
     {
-        // get category by id
-        return null;
+        return categoryRepository.findById(categoryId).orElse(null);
     }
 
     public Category create(Category category)
